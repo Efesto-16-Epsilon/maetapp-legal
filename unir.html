@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="robots" content="noindex"/>
 <title>Unirme a un grupo · Maetapp</title>
 <style>
   :root { --tinta:#1F1B17; --suave:#5C544A; --tenue:#9A8F7F;
@@ -16,7 +17,7 @@
   .sub { color:var(--suave); font-size:14px; margin:0 0 20px; }
   .codigo { font-size:30px; letter-spacing:6px; font-weight:700; text-align:center;
             color:var(--acento); background:#FDF3EF; border:1.5px solid var(--acento);
-            border-radius:12px; padding:16px 10px; margin:0 0 18px; }
+            border-radius:12px; padding:16px 10px; margin:0 0 18px; word-break:break-all; }
   .btn { display:block; text-align:center; text-decoration:none; font-weight:600;
          border-radius:12px; padding:15px 14px; margin-bottom:10px; font-size:15px; }
   .primario { background:var(--acento); color:#fff; }
@@ -34,7 +35,7 @@
   <div class="codigo" id="codigo">—</div>
 
   <a class="btn primario" id="abrir" href="#">Abrir en Maetapp</a>
-  <a class="btn secundario"
+  <a class="btn secundario" id="tienda"
      href="https://play.google.com/store/apps/details?id=com.maetapp.app">
     Todavía no tengo la app
   </a>
@@ -51,15 +52,28 @@
 </div>
 
 <script>
-  // El código viaja en la liga. Esta página existe solo para el rato en que
-  // Android todavía no verificó el dominio: una vez verificado, la liga abre
-  // la app directamente y nadie llega hasta aquí.
-  var p = new URLSearchParams(location.search);
-  var c = (p.get('codigo') || p.get('c') || '').trim().toUpperCase();
+  // El código viaja en la liga DESPUÉS DE «#» (…/unir#codigo=K7M-3PQ): eso
+  // nunca sale del teléfono, ni a GitHub ni a nadie. También se acepta
+  // «?codigo=», la forma de las ligas que se mandaron antes del 2026-11-28.
+  function leer(texto) {
+    var p = new URLSearchParams((texto || '').replace(/^[#?]/, ''));
+    return p.get('codigo') || p.get('c') || '';
+  }
+  var c = (leer(location.hash) || leer(location.search)).trim().toUpperCase();
+  var tienda = 'https://play.google.com/store/apps/details?id=com.maetapp.app';
 
   if (c) {
     document.getElementById('codigo').textContent = c;
-    document.getElementById('abrir').href = 'maetapp://unir?codigo=' + encodeURIComponent(c);
+    var ruta = 'unir?codigo=' + encodeURIComponent(c);
+    var abrir = 'maetapp://' + ruta;
+    if (/Android/i.test(navigator.userAgent)) {
+      // «intent:» abre la app si está instalada y, si no, la tienda.
+      abrir = 'intent://' + ruta + '#Intent;scheme=maetapp;package=com.maetapp.app;'
+        + 'S.browser_fallback_url=' + encodeURIComponent(tienda) + ';end';
+      // Sin esperar el toque; si el navegador no lo permite, queda el botón.
+      setTimeout(function () { location.href = abrir; }, 300);
+    }
+    document.getElementById('abrir').href = abrir;
   } else {
     document.getElementById('codigo').textContent = 'Sin código';
     document.getElementById('abrir').style.display = 'none';
