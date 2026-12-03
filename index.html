@@ -35,22 +35,26 @@
 </style>
 </head>
 <body>
+<!-- Versión 1.6 (2026-12-02). Debe decir LO MISMO que src/screens/legal/PrivacidadScreen.tsx.
+     Citas verificadas contra los textos vigentes de la Cámara de Diputados: LFPDPPP y LGPDPPSO
+     nuevas (DOF 20-03-2025, última reforma 14-11-2025) y LGDNNA (art. 76). -->
 <div class="wrap">
   <header>
     <div class="logo">M</div>
     <h1>Aviso de Privacidad</h1>
-    <p class="meta">Maetapp · Versión 1.5 · Última actualización: 25 de octubre de 2026</p>
+    <p class="meta">Maetapp · Versión 1.6 · Última actualización: 2 de diciembre de 2026</p>
   </header>
 
   <p>
-    En cumplimiento con la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares</strong>
-    (LFPDPPP, DOF 05-07-2010) y su Reglamento, así como con la <strong>Ley General de Protección de Datos Personales en
-    Posesión de Sujetos Obligados</strong> (LGPDPPSO), <strong>Maetapp</strong> pone a su disposición el presente Aviso de Privacidad.
+    En cumplimiento de los artículos 14 y 15 de la <strong>Ley Federal de Protección de Datos Personales en Posesión de los
+    Particulares</strong> (LFPDPPP, DOF 20-03-2025), <strong>Maetapp</strong> pone a su disposición el presente Aviso de Privacidad.
+    Cuando la escuela es pública, a ella le aplica además, como sujeto obligado, la <strong>Ley General de Protección de Datos
+    Personales en Posesión de Sujetos Obligados</strong> (LGPDPPSO, DOF 20-03-2025).
   </p>
 
-  <h2>I. Identidad del responsable</h2>
+  <h2>I. Identidad y domicilio del responsable</h2>
   <div class="card">
-    <!-- Deben coincidir exactamente con src/data/responsable.ts (art. 16 fr. I LFPDPPP). -->
+    <!-- Deben coincidir exactamente con src/data/responsable.ts (art. 15 fr. I LFPDPPP). -->
     <p style="margin:0">
       Responsable del tratamiento de los datos recabados a través de la aplicación <strong>Maetapp</strong>:<br><br>
       <strong>Luis Eduardo Armendáriz del Río</strong><br>
@@ -65,77 +69,114 @@
   <p><strong>A. Datos del docente (titular de la cuenta):</strong></p>
   <ul>
     <li>Nombre completo y correo electrónico.</li>
-    <li>Nombre de la institución educativa y, opcionalmente, Clave de Centro de Trabajo (CCT).</li>
-    <li>Identificador de autenticación (Google, Apple o credencial de correo).</li>
+    <li>Nombre de la institución educativa y, si lo proporciona, su Clave de Centro de Trabajo (CCT).</li>
+    <li>Identificador de autenticación (Google, Apple o correo y contraseña).</li>
   </ul>
-  <p><strong>B. Datos de alumnos (ingresados por el docente en ejercicio de sus funciones):</strong></p>
+  <p><strong>B. Datos de madres, padres o tutores que usan la aplicación:</strong></p>
   <ul>
-    <li>Nombre completo del alumno y nombre del tutor/madre/padre.</li>
+    <li>Nombre y correo electrónico, y el vínculo con su hijo o hija, que establecen con el código que les da el docente.</li>
+    <li>La ficha de emergencia y los contactos de emergencia, si deciden declararlos (sección V).</li>
+    <li>Las confirmaciones de lectura y de «Enterado» que dan a los avisos.</li>
+  </ul>
+  <p><strong>C. Datos del personal de dirección:</strong> nombre, cargo y escuela.</p>
+  <p><strong>D. Datos de alumnos (ingresados por el docente en ejercicio de sus funciones):</strong></p>
+  <ul>
+    <li>Nombre completo del alumno y nombre del tutor, madre o padre.</li>
     <li>Registros de asistencia (presente, ausente, tarde, justificado).</li>
-    <li>Calificaciones por criterio de evaluación (escala 0–10, Acuerdo 696 SEP).</li>
-    <li>Registros de incidencias (conducta, salud o reconocimiento) y evidencias multimedia asociadas.</li>
+    <li>Calificaciones por criterio de evaluación, en escala de 0 a 10.</li>
+    <li>Actividades y sus entregas, con la fotografía del trabajo de cada alumno (evidencias del portafolio).</li>
+    <li>Registros de incidencias (conducta, salud, reconocimiento o protección) y sus fotografías de evidencia.</li>
     <li>Ficha de emergencia declarada por el tutor: alergias y condiciones relevantes para el cuidado del alumno en la escuela.</li>
-    <li>Datos de contacto del tutor (teléfono, correo) y notas médicas, cuando el docente los captura.</li>
+    <li>Datos de contacto del tutor (teléfono, correo) y notas, cuando el docente los anota; se quedan cifrados en su dispositivo (sección VIII).</li>
     <li>Ficha descriptiva: valoración pedagógica que el docente redacta sobre el avance del alumno, sus necesidades de aprendizaje y los apoyos que requiere.</li>
     <li>Contactos de emergencia: nombre, parentesco y teléfono de hasta dos personas que el propio tutor señala para que la escuela pueda localizarlas si él no contesta, y si autoriza que se le entregue al alumno.</li>
   </ul>
-  <p><strong>C. Datos técnicos:</strong> identificador de publicidad del dispositivo (utilizado por Google AdMob; ver sección IX).</p>
+  <p><strong>E. Datos técnicos:</strong> el identificador de publicidad del dispositivo (Google AdMob, sección IX) y el identificador que el teléfono usa para recibir notificaciones.</p>
+  <p><strong>F. Datos sensibles:</strong> las incidencias de salud, de conducta y de protección, la ficha de emergencia y la ficha
+    descriptiva pueden contener <strong>datos personales sensibles</strong> en términos del artículo 2, fracción VI de la LFPDPPP.
+    Su tratamiento requiere el consentimiento expreso y por escrito del titular (artículo 8 de la LFPDPPP), que tratándose de
+    menores de edad otorgan su madre, padre o tutor. La Ley General de los Derechos de Niñas, Niños y Adolescentes (LGDNNA)
+    les reconoce el derecho a la intimidad y a la protección de sus datos personales (artículo 76).</p>
 
-  <h2>III. Datos sensibles</h2>
-  <p>
-    Los registros de incidencias de tipo "Salud" y "Conducta", así como las notas médicas, constituyen
-    <strong>datos personales sensibles</strong> conforme al artículo 3, fracción VI de la LFPDPPP. Su tratamiento
-    requiere el consentimiento del titular o, tratándose de menores de edad, de su tutor o madre/padre de familia,
-    conforme al artículo 50 de la Ley General de los Derechos de Niñas, Niños y Adolescentes (LGDNNA).
-  </p>
-
-  <h2>IV. Finalidades del tratamiento</h2>
+  <h2>III. Finalidades del tratamiento</h2>
   <p><strong>Primarias</strong> (necesarias para el servicio):</p>
   <ul>
-    <li>Gestión del registro de asistencia conforme a lineamientos SEP.</li>
-    <li>Captura y resguardo de calificaciones en la escala oficial 0–10 (Acuerdo 696).</li>
-    <li>Registro de incidencias académicas y de conducta para la protección legal del docente.</li>
-    <li>Generación de reportes y boletas para padres de familia y autoridades escolares.</li>
+    <li>Registro de asistencia del grupo.</li>
+    <li>Captura y resguardo de calificaciones (escala de 0 a 10).</li>
+    <li>Registro inmutable de incidencias académicas, de conducta, de salud y de protección.</li>
+    <li>Comunicación entre la escuela y las familias: avisos, actividades y, cuando el docente lo decide, las incidencias en que participa el alumno.</li>
+    <li>Localizar a un adulto responsable si el alumno sufre un accidente o se enferma y no es posible comunicarse con su tutor.</li>
+    <li>Generación de reportes, boletas y documentos para madres, padres o tutores y para la dirección de la escuela.</li>
   </ul>
-  <p><strong>Secundarias</strong> (puede oponerse a ellas; ver sección VII):</p>
+  <p><strong>Secundarias</strong> (no son necesarias para el servicio; puede oponerse a ellas como indica la sección VII):</p>
   <ul>
     <li>Mejora del servicio mediante análisis estadístico anonimizado de uso.</li>
     <li>Envío de comunicaciones sobre actualizaciones y nuevas funcionalidades.</li>
   </ul>
 
-  <h2>V. Transferencias de datos</h2>
-  <p>Maetapp podrá transferir datos personales sin requerir consentimiento en los supuestos del artículo 37 de la LFPDPPP:</p>
+  <h2>IV. Base legal del tratamiento</h2>
   <ul>
-    <li>A autoridades educativas (SEP, USICAMM) cuando sea requerido por mandato legal o resolución judicial.</li>
-    <li>A proveedores de infraestructura tecnológica (almacenamiento en la nube: Supabase) bajo estándares equivalentes de protección.</li>
+    <li>Artículo 3° constitucional: el Estado tiene obligación de garantizar la prestación del servicio educativo; el docente actúa como agente del sistema.</li>
+    <li>Artículo 7 de la LFPDPPP: consentimiento del titular al aceptar el presente aviso.</li>
+    <li>Artículo 8 de la LFPDPPP: consentimiento expreso y por escrito para los datos sensibles.</li>
+    <li>Artículo 9, fracción IV de la LFPDPPP: datos necesarios para cumplir obligaciones derivadas de una relación jurídica (la prestación del servicio educativo).</li>
   </ul>
-  <p>Maetapp <strong>no vende, alquila ni comercializa</strong> datos personales de docentes ni de alumnos a terceros con fines distintos al educativo.</p>
+
+  <h2>V. Quién más trata los datos</h2>
+  <p><strong>Transferencias.</strong> Maetapp solo comunicará datos personales sin su consentimiento en los supuestos del artículo 36
+    de la LFPDPPP, como cuando lo exija una ley o una resolución de autoridad competente.</p>
+  <p><strong>Personas encargadas.</strong> Estos proveedores tratan datos por cuenta de Maetapp (artículo 2, fracción XII de la
+    LFPDPPP), únicamente para prestar el servicio:</p>
+  <ul>
+    <li><strong>Supabase</strong>: base de datos, archivos e inicio de sesión. Sus servidores están en <strong>Estados Unidos</strong> (región us-east-2, Ohio).</li>
+    <li><strong>Google</strong>: inicio de sesión con Google, entrega de notificaciones (Firebase) y publicidad (AdMob, sección IX).</li>
+    <li><strong>Expo</strong>: envío de notificaciones. El texto de la notificación no lleva nombres de alumnos ni el contenido de los registros.</li>
+    <li><strong>Brevo</strong>: envío de los correos de la cuenta, por ejemplo para recuperar la contraseña.</li>
+    <li><strong>Google Cloud Vision</strong>: lectura de la fotografía de una lista de alumnos, solo si el docente lo acepta. La foto
+      se lee primero en el propio teléfono y no sale de él; a Google solo le llegan datos técnicos de ese lector (modelo del teléfono,
+      versión de la aplicación, tiempos, errores y un identificador de la instalación). Si el teléfono no logra leerla y el docente
+      acepta, la foto se envía a Google Cloud Vision, que la usa únicamente para extraer el texto, la procesa sin guardarla y no la
+      usa para entrenar sus modelos, conforme a sus
+      <a href="https://cloud.google.com/vision/docs/data-usage" target="_blank" rel="noopener">condiciones</a>. Una lista pegada
+      desde otra aplicación no sale del teléfono.</li>
+  </ul>
+  <p>Maetapp <strong>no vende, alquila ni comercializa</strong> datos personales de docentes, familias ni alumnos.</p>
 
   <p><strong>Dentro de la escuela.</strong> Cuando el docente decide sumar su grupo a una escuela registrada en Maetapp, y la dirección de esa escuela acepta la solicitud, los datos del grupo quedan al alcance de las siguientes personas y de nadie más:</p>
   <ul>
     <li>Docente titular del grupo: todo lo que él mismo registra.</li>
     <li>Docentes de asignatura del mismo grupo: la lista de alumnos, la ficha descriptiva y la ficha de emergencia. No ven las calificaciones, actividades ni incidencias de los demás docentes.</li>
-    <li>Equipo de dirección del plantel (dirección y subdirecciones): los totales por grupo —asistencia, promedio y número de incidencias— y, además, la <strong>ficha descriptiva</strong>, la <strong>ficha de emergencia</strong> y los <strong>contactos de emergencia</strong> de cada alumno de la escuela.</li>
+    <li>Equipo de dirección del plantel (dirección y subdirecciones): los totales por grupo —asistencia, promedio y número de incidencias—;
+      la <strong>ficha descriptiva</strong>, la <strong>ficha de emergencia</strong> y los <strong>contactos de emergencia</strong> de cada
+      alumno de la escuela; la <strong>bitácora de incidencias</strong> de los grupos de su escuela —tipo, alumno, grupo y fecha—, cuyo
+      contenido puede abrir y firmar de recibido; y los documentos que el docente le entregue desde la aplicación (bitácora de
+      incidencias, listas de asistencia, planeaciones y actas).</li>
   </ul>
-  <p>El acceso de la dirección se sustenta en el <em>Perfil, parámetros e indicadores para personal con funciones de dirección y de supervisión</em> (SEP/CNSPD), que le atribuye la responsabilidad de identificar lo que favorece o limita el aprendizaje de los alumnos del plantel para brindar apoyo con fines de mejora, y en el artículo 10, fracción II de la LFPDPPP, por tratarse de la ejecución del mismo servicio educativo.</p>
+  <p>El acceso de la dirección se sustenta en sus funciones de dirección del plantel —identificar lo que favorece o limita el aprendizaje de los alumnos para brindarles apoyo con fines de mejora— y en el artículo 9, fracción IV de la LFPDPPP, por tratarse de la ejecución del mismo servicio educativo.</p>
   <p>Ese acceso está acotado al plantel: un directivo únicamente alcanza los datos de los grupos cuyo docente titular decidió sumarlos a su escuela y que él mismo aprobó. Las dos partes tienen que estar de acuerdo. El docente puede retirar su grupo en cualquier momento, y al hacerlo el acceso de la dirección termina.</p>
-  <p>Cada consulta que un directivo hace a una ficha descriptiva, a una ficha de emergencia o a los contactos queda registrada —quién, de qué alumno, qué consultó y cuándo— y ese registro está a disposición del docente titular del alumno dentro de la propia aplicación.</p>
-  <p>La dirección <strong>no</strong> accede a las calificaciones individuales, a las actividades ni al contenido de las incidencias de cada alumno. Esos registros siguen siendo del docente que los capturó.</p>
+  <p>Cada consulta que un directivo hace a una ficha descriptiva, a una ficha de emergencia, a los contactos de emergencia o al contenido de una incidencia queda registrada —quién, de qué alumno, qué consultó y cuándo— y ese registro está a disposición del docente titular del alumno dentro de la propia aplicación.</p>
+  <p>La dirección <strong>no</strong> accede a las calificaciones individuales ni a las actividades de cada alumno.</p>
+  <p><strong>Incidencias sobre alumnos de otro grupo.</strong> Si un docente registra una incidencia sobre un alumno que no es de su grupo, la ven también el docente titular de ese alumno, la dirección de la escuela de ese alumno y, cuando el docente decide avisar, su madre, padre o tutor.</p>
+  <p><strong>Madres, padres y tutores.</strong> Desde su propia aplicación ven, únicamente de su hijo o hija: los avisos del grupo, las actividades y sus fotografías, el horario, su asistencia y sus calificaciones y, cuando el docente decide avisarles, las incidencias en que participa. Las incidencias de protección nunca se muestran a las familias.</p>
   <p><strong>Contactos de emergencia.</strong> Se recaban con <strong>consentimiento expreso del tutor</strong>, que se guarda con fecha, porque se trata de datos de un tercero —un familiar o un vecino— que el tutor proporciona. Sin esa autorización no se guardan ni los ve nadie. Declarar que no hay nadie más a quién llamar es una respuesta válida y no requiere autorización, porque no revela ningún dato.</p>
 
   <h2>VI. Plazo de conservación</h2>
   <p>
-    En cumplimiento del principio de calidad (artículo 11 de la LFPDPPP y artículo 37 de su Reglamento), los datos se
-    cancelan automáticamente cuando dejan de ser necesarios para la finalidad que los originó. Maetapp aplica estos
-    plazos <strong>sin que el docente tenga que solicitarlo</strong>:
+    En cumplimiento del principio de calidad (artículo 10 de la LFPDPPP), los datos se suprimen cuando dejan de ser necesarios para
+    la finalidad que los originó. Maetapp aplica estos plazos <strong>sin que el docente tenga que solicitarlo</strong>:
   </p>
   <div class="tabla">
   <table>
     <tr><th>Dato</th><th>Plazo</th><th>Qué ocurre al vencer</th></tr>
     <tr>
-      <td><strong>Fotografías</strong> (avisos del mural y evidencias de trabajos)</td>
+      <td><strong>Fotografías y archivos del periódico mural</strong> (incluidos los documentos adjuntos a un aviso)</td>
       <td><strong>30 días</strong> desde su publicación</td>
-      <td>Se eliminan del dispositivo y del servidor, incluido el archivo de imagen. El aviso o el registro de entrega se conservan sin la imagen.</td>
+      <td>Se eliminan del dispositivo y del servidor. El aviso se conserva sin ellos.</td>
+    </tr>
+    <tr>
+      <td><strong>Evidencias del portafolio</strong> (la fotografía del trabajo de cada alumno)</td>
+      <td>Durante el ciclo escolar</td>
+      <td>Se eliminan junto con las actividades.</td>
     </tr>
     <tr>
       <td><strong>Actividades</strong> (título, descripción y el material adjunto, incluidas fotografías de ejercicios o material de apoyo)</td>
@@ -150,12 +191,12 @@
     <tr>
       <td><strong>Incidencias y actas</strong></td>
       <td><strong>5 años</strong> desde su registro</td>
-      <td>Se conservan por su valor probatorio y de trazabilidad. Después se eliminan.</td>
+      <td>Se conservan por su valor probatorio y de trazabilidad; durante ese plazo no pueden modificarse ni eliminarse desde la aplicación. Después se eliminan, también las de un grupo que el docente haya eliminado.</td>
     </tr>
     <tr>
       <td><strong>Fotografías de evidencia de una incidencia</strong></td>
       <td><strong>5 años</strong>, igual que la incidencia</td>
-      <td>A diferencia de las demás fotografías, no se cancelan a los 30 días porque forman parte de la prueba: un acta de conducta o de salud sin la evidencia que la sustenta pierde el valor para el que se levantó. Se eliminan junto con la incidencia.</td>
+      <td>A diferencia de las fotografías del mural, no se eliminan a los 30 días porque forman parte de la prueba: un acta de conducta o de salud sin la evidencia que la sustenta pierde el valor para el que se levantó. Se eliminan junto con la incidencia.</td>
     </tr>
   </table>
   </div>
@@ -165,17 +206,23 @@
     conservación sea obligatoria por ley durante el plazo señalado arriba.
   </p>
 
-  <h2>VII. Derechos ARCO</h2>
+  <h2>VII. Derechos ARCO y revocación del consentimiento</h2>
   <p>
-    El titular tiene derecho a <strong>Acceder, Rectificar, Cancelar u Oponerse</strong> (derechos ARCO) al tratamiento de
-    sus datos, conforme al artículo 28 de la LFPDPPP. Para ejercerlos:
+    El titular, o su representante, tiene derecho a <strong>Acceder, Rectificar, Cancelar u Oponerse</strong> (derechos ARCO) al
+    tratamiento de sus datos, conforme a los artículos 21 a 31 de la LFPDPPP. Para ejercerlos:
   </p>
   <ul>
     <li>Envíe su solicitud a: <a href="mailto:maetappsupport@gmail.com">maetappsupport@gmail.com</a></li>
     <li>Incluya: nombre completo, correo registrado, derecho que desea ejercer y su fundamento.</li>
-    <li>Recibirá respuesta en un plazo máximo de 20 días hábiles.</li>
+    <li>Recibirá respuesta en un plazo máximo de 20 días hábiles y, si procede, se hará efectiva dentro de los 15 días hábiles siguientes.</li>
   </ul>
-  <p>Puede acudir al INAI si considera que su solicitud no fue atendida correctamente.</p>
+  <p>Por el mismo medio puede revocar su consentimiento en cualquier momento (sin efectos retroactivos), oponerse a las finalidades
+    secundarias o pedir que se limite el uso o la divulgación de sus datos. El tutor puede borrar en cualquier momento, desde la
+    aplicación, la ficha y los contactos de emergencia de su hijo, y la publicidad personalizada se puede limitar desde los ajustes
+    del dispositivo.</p>
+  <p>Si no recibe respuesta o no está conforme con ella, puede presentar una solicitud de protección de derechos ante la
+    Secretaría Anticorrupción y Buen Gobierno dentro de los 15 días hábiles siguientes a la respuesta o, si no la recibió, una vez
+    vencido el plazo para darla (artículo 40 de la LFPDPPP).</p>
   <div class="card">
     <p style="margin:0"><strong>Eliminar su cuenta y todos sus datos.</strong> Puede hacerlo usted mismo desde la
     aplicación, en Ajustes → Eliminar mi cuenta, o solicitarlo por correo si ya la desinstaló.
@@ -186,12 +233,15 @@
   <h2>VIII. Seguridad de los datos</h2>
   <p>Maetapp implementa medidas de seguridad técnicas y administrativas, incluyendo:</p>
   <ul>
-    <li>Cifrado en tránsito mediante TLS.</li>
+    <li>Cifrado en tránsito (TLS). La base de datos y los archivos se guardan cifrados en el servidor.</li>
+    <li>Huella SHA-256 de cada incidencia y <strong>sello del servidor</strong> (HMAC-SHA256): al llegar al servidor la incidencia queda sellada, y cualquier cambio posterior a su contenido se detecta.</li>
+    <li>Control de acceso aplicado en el servidor: cada quien alcanza únicamente lo que le corresponde según la sección V.</li>
+    <li>Registro de cada consulta que el equipo de dirección hace a una ficha, a los contactos de emergencia o a una incidencia, a la vista del docente del alumno.</li>
+    <li>Las fotografías se suben sin datos de ubicación (GPS).</li>
+    <li>Las pantallas con datos sensibles de alumnos (incidencias, fichas, registros y fotografías) no permiten capturas de pantalla y no se muestran en la vista de aplicaciones recientes.</li>
     <li>El teléfono y el correo del tutor que el <strong>docente</strong> anota en su lista, y las notas que escribe sobre un alumno, se cifran en el dispositivo mediante el almacén seguro del sistema operativo (Android Keystore) y <strong>no se almacenan en la nube</strong>. Distinto es el contacto de emergencia que el propio <strong>tutor</strong> declara desde su aplicación, descrito en el punto siguiente.</li>
-    <li>La <strong>ficha de emergencia</strong> y los <strong>contactos de emergencia</strong> —que el propio tutor declara— sí se almacenan en el servidor, porque los escribe en su dispositivo y debe leerlos el docente en el suyo. Se tratan con <strong>consentimiento expreso</strong> del tutor (art. 9 LFPDPPP), que se registra con fecha, y las reglas del servidor solo los muestran a quienes enumera la sección V. El tutor puede consultarlos, corregirlos o eliminarlos en cualquier momento desde la app, y al hacerlo dejan de estar al alcance de la escuela de inmediato.</li>
-    <li>Control de acceso a nivel de fila: cada docente solo puede ver los datos de sus propios grupos.</li>
-    <li>Respaldo automático del sistema deshabilitado para proteger la sesión del usuario.</li>
-    <li>Sello de integridad por cada registro de incidencia.</li>
+    <li>La <strong>ficha de emergencia</strong> y los <strong>contactos de emergencia</strong> —que el propio tutor declara— sí se almacenan en el servidor, porque los escribe en su dispositivo y debe leerlos el docente en el suyo. Se tratan con <strong>consentimiento expreso</strong> del tutor (artículo 8 de la LFPDPPP), que se registra con fecha, y las reglas del servidor solo los muestran a quienes enumera la sección V. El tutor puede consultarlos, corregirlos o eliminarlos en cualquier momento desde la app, y al hacerlo dejan de estar al alcance de la escuela de inmediato.</li>
+    <li>Respaldo automático del sistema operativo deshabilitado para proteger la sesión del usuario.</li>
   </ul>
 
   <h2>IX. Publicidad (Google AdMob)</h2>
@@ -209,17 +259,20 @@
   <ul>
     <li>El docente debe obtener el consentimiento del tutor antes de registrar incidencias con datos de salud o conducta.</li>
     <li>Las fotografías o videos de alumnos solo deben capturarse con consentimiento del tutor y con finalidad exclusivamente educativa.</li>
+    <li>Las incidencias de protección (posible maltrato o abuso) nunca se muestran a las familias ni llevan fotografías.</li>
     <li>Ningún dato de alumno puede utilizarse fuera del ámbito escolar ni compartirse con terceros sin autorización expresa.</li>
-    <li>El acceso del equipo de dirección a la ficha descriptiva, a la ficha de emergencia y a los contactos de emergencia se limita al personal directivo del propio plantel, con la finalidad de apoyar al alumno y al docente. Supervisión escolar, jefatura de sector y jefatura de enseñanza quedan excluidas por ser figuras externas al plantel.</li>
+    <li>El acceso del equipo de dirección a la ficha descriptiva, a la ficha de emergencia, a los contactos de emergencia y a la bitácora de incidencias se limita al personal directivo del propio plantel, con la finalidad de apoyar al alumno y al docente. Supervisión escolar, jefatura de sector y jefatura de enseñanza quedan excluidas por ser figuras externas al plantel.</li>
     <li>El tutor puede consultar, corregir o borrar en cualquier momento, desde su propia aplicación, la ficha de emergencia y los contactos de su hijo. Borrarlos equivale a retirar el consentimiento.</li>
   </ul>
-  <p>El público objetivo de la aplicación son <strong>docentes adultos</strong>; Maetapp no está dirigida a ni diseñada para su uso directo por menores de edad.</p>
+  <p>El público objetivo de la aplicación son <strong>docentes adultos</strong> y las familias de sus alumnos; Maetapp no está dirigida a ni diseñada para su uso directo por menores de edad.</p>
 
   <h2>XI. Cambios al aviso</h2>
-  <p>Cualquier modificación será notificada en la aplicación. La versión vigente siempre estará disponible en esta página y en la sección "Privacidad" dentro de los ajustes de la app.</p>
+  <p>Cualquier modificación será notificada en la aplicación con al menos 15 días de anticipación. La versión vigente siempre estará disponible en esta página y en la sección "Privacidad" dentro de los ajustes de la app.</p>
 
-  <h2>XII. Autoridad supervisora</h2>
-  <p>Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI) · <a href="https://www.inai.org.mx" target="_blank" rel="noopener">www.inai.org.mx</a></p>
+  <h2>XII. Autoridad en materia de protección de datos</h2>
+  <p><strong>Secretaría Anticorrupción y Buen Gobierno</strong>, autoridad en materia de protección de datos personales en posesión
+    de particulares conforme a la LFPDPPP (DOF 20-03-2025), que asumió esas funciones del extinto INAI ·
+    <a href="https://www.gob.mx/buengobierno" target="_blank" rel="noopener">www.gob.mx/buengobierno</a></p>
 
   <footer>
     © 2026 Maetapp · Contacto: <a href="mailto:maetappsupport@gmail.com">maetappsupport@gmail.com</a>
